@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="report.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="column">
+         <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="./home.html" aria-label="Road Watch home">
+                <img src="./images/Golden Map Pin Road Emblem (1).png" alt="">
+                <span class="brand-copy">
+                    <h1>ROAD <span>WATCH</span></h1>
+                    <p>Better Roads, Safer Nigeria</p>
+                </span>
+            </a>
+
+            <div class="nav-links">
+                <a href="./home.html" aria-current="page">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./reports.html">Reports</a>
+                <a href="./maps.html">Maps</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./dashboard.html">Dashboard</a>
+                <a class="nav-cta" href="./report.html">Report A Road</a>
+            </div>
+        </nav>
+       <div class="page">
+        <div class="right-column">
+            <h1>Report a Bad Road</h1>
+            <p>Your report can help get it fixed. Please provide as much detail as possible</p>
+        </div>
+
+        <div class="left-column">
+            <div class="column-up">
+                <div class="search-box">
+                    <strong>Location</strong>
+                    <input type="text" placeholder="Enter location or landmark">
+                </div>
+
+                <div class="filter-box">
+                    <strong>Type of Problem</strong>
+                    <select>
+                        <option value="">--Select Type--</option>
+                        <option value="pothole">Pothole</option>
+                        <option value="flooding">Flooding</option>
+                        <option value="erosion">Road Erosion</option>
+                        <option value="damaged">Damaged Road</option>
+                    </select>
+                </div>
+
+                <div>
+                    <p>Road Name (Optional)</p>
+                    <input type="text" placeholder="Enter road name">
+                </div>
+            </div>
+
+            <div class="report-details">
+                <div>
+                    <p>Description</p>
+                    <textarea placeholder="Type your message"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="road-image">Add Image</label>
+                    <div class="upload-box">
+                        <input type="file" id="road-image" name="road-image" accept="image/*">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <p>Click to upload an image</p>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>ROAD WATCH</title>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="./home.html" aria-label="Road Watch home">
+                <img src="./images/Golden Map Pin Road Emblem (1).png" alt="">
+                <span class="brand-copy">
+                    <h1>ROAD <span>WATCH</span></h1>
+                    <p>Better Roads, Safer Nigeria</p>
+                </span>
+            </a>
+
+            <div class="nav-links">
+                <a href="./home.html" aria-current="page">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./reports.html">Reports</a>
+                <a href="./maps.html">Maps</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./dashboard.html">Dashboard</a>
+                <a class="nav-cta" href="./report.html">Report A Road</a>
+            </div>
+        </nav>
+
+        <div class="over">
+            <h1>Dashboard Overview</h1>
+
+            <p>Today: 26 October 2026</p>
+        </div>
+
+        <div class="overview">
+            <div class="grid">
+                <i class="fa-solid fa-clipboard-list logo"></i>
+                <div>
+                   <h2>245</h2>
+                   <p>Total Reports</p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <i class="fa-regular fa-clock logo"></i>
+                <div>
+                   <h2>50</h2> 
+                   <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <i class="fa-solid fa-chart-line logo"></i>
+                <div>
+                    <h2>60</h2>
+                    <p>In Progress</p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <i class="fa-solid fa-shield logo"></i>
+                <div>
+                    <h2>135</h2>
+                    <p>Resolved</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="status">
+            
+            <div class="chart">
+                <div class="chart-title">Reports by Status</div>
+
+                <div class="chart-content">
+                  <div class="donut-chart"></div>
+
+                  <div class="chart-percent">
+                     <p><span class="dot pending"></span> Pending (50) - 20%</p>
+                     <p><span class="dot progress"></span> In Progress (60) - 24%</p>
+                     <p><span class="dot resolved"></span> Resolved (135) - 56%</p>
+                   </div>
+                </div>
+            </div>
+
+            <div class="recent">
+               <div class="recent-title">
+                 Recent Reports
+               </div>
+
+               <div class="recent-row">
+                 <h5>Location</h5>
+                 <h5>Type</h5>
+                 <h5>Status</h5>
+                 <h5>Date</h5>
+               </div>
+
+               <div class="recent-row">
+                 <h5>Zaria Road,Kaduna</h5>
+                 <h5>Potholes</h5>
+                 <h5 class="orange">Pending</h5>
+                 <h5>28 November 2026</h5>
+               </div>
+
+               <div class="recent-row">
+                 <h5>Ogombo Road,Lagos</h5>
+                 <h5>Erosion</h5>
+                 <h5 class="blue">In Progress</h5>
+                 <h5>28 November 2026</h5>
+               </div>
+
+               <div class="recent-row">
+                <h5>Ejigbo Road,Lagos</h5>
+                <h5>Cracked Road,Lagos</h5>
+                <h5 class="green">Resolved</h5>
+                <h5>27 November 2026</h5>
+               </div>
+
+               <div class="recent-row">
+                <h5>Idi-Oro Road,Lagos</h5>
+                <h5>Cracked Road</h5>
+                <h5 class="orange">Pending</h5>
+                <h5>26 November 2026</h5>
+               </div>
+
+               <div class="recent-row">
+                <h5>Mushin-Isolo Road,Lagos</h5>
+                <h5>Pothole</h5>
+                <h5 class="blue">In Progress</h5>
+                <h5>25 November 2026</h5>
+               </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

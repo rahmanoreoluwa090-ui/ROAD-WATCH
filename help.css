@@ -1,0 +1,274 @@
+@media (max-width: 850px) {
+    .nav {
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-links {
+        width: 100%;
+        margin-left: 0;
+        justify-content: space-between;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 520px) {
+    .nav {
+        padding: 12px;
+    }
+
+    .nav-links {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        column-gap: 16px;
+        row-gap: 10px;
+    }
+}
+
+
+@media (max-width: 760px) {
+    .how {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 12px;
+        padding: 18px 16px;
+    }
+
+    .how-it-works,
+    .hows,
+    .dashboard {
+        grid-column: 1;
+    }
+
+    .hows {
+        grid-row: 2;
+    }
+
+    .dashboard {
+        grid-row: 3;
+    }
+}
+
+@media (max-width: 480px) {
+    .hows {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 18px;
+    }
+
+    .hows::before {
+        display: none;
+    }
+
+    .dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 14px;
+    }
+
+    .dashboard > div:nth-of-type(3) {
+        border-left: 0;
+    }
+}
+@media (max-width: 760px) {
+    .reported-roads {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .reported {
+        padding: 8px 16px 20px;
+    }
+
+    .reported-roads {
+        gap: 10px;
+    }
+
+    .road > img {
+        height: 72px;
+    }
+
+    .road > div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .road h4 {
+        grid-column: 1;
+    }
+
+    .road small {
+        font-size: 7px;
+    }
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-down {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .road h1 {
+        margin: 30px 24px 18px;
+    }
+
+    .road-text {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin: 0 24px;
+    }
+
+    .road-copy p {
+        font-size: 18px;
+    }
+
+    .road-image img {
+        height: clamp(220px, 55vw, 320px);
+    }
+}
+
+@media (max-width: 850px) {
+    .mission {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 24px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 24px;
+    }
+
+    .value-card:nth-child(3) {
+        border-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .mission,
+    .values-grid {
+        grid-template-columns: 1fr;
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    .value-card,
+    .value-card + .value-card {
+        padding: 12px 0;
+        border-left: 0;
+    }
+}
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slide-in-down {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-down {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+<section class="map-section">
+    <h2>Road Damage Map</h2>
+    <p>Explore reported road problems across Nigeria.</p>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=3.2%2C6.4%2C3.6%2C6.7&layer=mapnik"
+            width="100%"
+            height="500"
+            style="border:0;"
+            loading="lazy">
+        </iframe>
+    </div>
+</section>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="maps.css">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="./home.html" aria-label="Road Watch home">
+                <img src="./images/Golden Map Pin Road Emblem (1).png" alt="">
+                <span class="brand-copy">
+                    <h1>ROAD <span>WATCH</span></h1>
+                    <p>Better Roads, Safer Nigeria</p>
+                </span>
+            </a>
+
+            <div class="nav-links">
+                <a href="./home.html" aria-current="page">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./reports.html">Reports</a>
+                <a href="./maps.html">Maps</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./dashboard.html">Dashboard</a>
+                <a class="nav-cta" href="./report.html">Report A Road</a>
+            </div>
+        </nav>
+
+        <div class="road-map-page">
+
+        <section class="map-sidebar">
+
+            <h1>Road Issues Map</h1>
+
+            <p class="map-description">
+                Explore reported road issues
+                across different locations.
+            </p>
+
+
+            
+            <div class="map-reports">
+
+                <div class="map-row">
+                    <div class="map-name">
+                        <span class="map-pin all-pin"></span>
+                        <span>All Reports</span>
+                    </div>
+
+                    <strong>245+</strong>
+                </div>
+
+
+                <div class="map-row">
+                    <div class="map-name">
+                        <span class="map-pin pending-pin"></span>
+                        <span>Pending</span>
+                    </div>
+
+                    <strong>50+</strong>
+                </div>
+
+
+                <div class="map-row">
+                    <div class="map-name">
+                        <span class="map-pin progress-pin"></span>
+                        <span>In Progress</span>
+                    </div>
+
+                    <strong>60+</strong>
+                </div>
+
+
+                <div class="map-rows">
+                    <div class="map-name">
+                        <span class="map-pin resolved-pin"></span>
+                        <span>Resolved</span>
+                    </div>
+
+                    <strong>135+</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="road-map">
+
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=3.25%2C6.40%2C3.55%2C6.65&layer=mapnik"
+                title="ROAD WATCH road issues map"
+                loading="fast">
+            </iframe>
+
+        </section>
+        </div>
+    </div>
+</body>
+</html>
