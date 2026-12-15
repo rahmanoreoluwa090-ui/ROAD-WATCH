@@ -335,6 +335,123 @@ body {
     margin: 0;
 }
 
+.home-footer {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.15fr) minmax(250px, 2fr) minmax(150px, 1.2fr) minmax(70px, 0.55fr) minmax(170px, 1.25fr);
+    align-items: center;
+    gap: 24px;
+    padding: 14px clamp(24px, 8vw, 120px);
+    background: #071832;
+    color: #fff;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-brand > img {
+    width: 34px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.footer-brand > span {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.footer-brand strong {
+    font-size: 15px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.footer-brand strong span {
+    color: #ffb900;
+}
+
+.footer-brand small {
+    color: #d3dae5;
+    font-size: 6px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.footer-links,
+.footer-community,
+.footer-icon,
+.footer-copyright {
+    min-height: 52px;
+    border-left: 1px solid rgba(255, 255, 255, 0.18);
+    padding-left: 28px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    align-content: center;
+    gap: 4px 24px;
+}
+
+.footer-links h2,
+.footer-community h2 {
+    margin: 0;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.footer-links h2 {
+    grid-column: 1 / -1;
+}
+
+.footer-links a {
+    color: #fff;
+    font-size: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 160ms ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    color: #ffb900;
+}
+
+.footer-community p,
+.footer-copyright p {
+    margin: 6px 0 0;
+    color: #e0e5ed;
+    font-size: 8px;
+    line-height: 1.5;
+}
+
+.footer-icon {
+    display: grid;
+    place-items: center;
+}
+
+.footer-icon svg {
+    display: block;
+    width: 42px;
+    height: 42px;
+    fill: #ffb900;
+}
+
+.footer-copyright {
+    display: flex;
+    align-items: center;
+}
+
+.footer-copyright p {
+    margin: 0;
+}
+
+
 @media (max-width: 900px) {
     .page {
         grid-template-columns: 1fr;
